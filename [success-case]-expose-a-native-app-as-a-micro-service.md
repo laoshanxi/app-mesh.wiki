@@ -1,0 +1,1 @@
+[success case] expose a native app as a micro service
