@@ -1,0 +1,1 @@
+[success case] run as a standalone JWT server
