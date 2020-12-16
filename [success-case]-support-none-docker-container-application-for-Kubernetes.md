@@ -1,1 +1,0 @@
-[success case] support none-docker container application for Kubernetes
