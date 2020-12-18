@@ -1,1 +1,0 @@
-[success case] run as a REST file server
