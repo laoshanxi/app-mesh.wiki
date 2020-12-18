@@ -10,7 +10,7 @@ JWT authentication is a popular authentication method for HTTP service and clien
 
 ## Bellow APIs for security:
 
-Method | URI | Body/Headers | Desc
+Index | Method | URI | Body/Headers | Desc
 ---|---|---|---|---
 1 |POST| /appmesh/login | UserName=base64(uname) <br> Password=base64(passwd) <br> Optional: <br> ExpireSeconds=600 | JWT authenticate login
 2 |POST| /appmesh/auth | curl -X POST -k -H "Authorization:Bearer ZWrrpKI" https://127.0.0.1:6060/appmesh/auth <br> Optional: <br> AuthPermission=permission_id | JWT token and permission authenticate
