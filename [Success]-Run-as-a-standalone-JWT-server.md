@@ -26,7 +26,7 @@ Index | Method | URI | Body/Headers | Desc
 12 |GET | /appmesh/user/permissions |  | Get user self permissions, user token is required in header
 13 |GET | /appmesh/permissions |  | Get all permissions
 14 |GET | /appmesh/user/groups |  | Get all user groups
-15 |GET | /appmesh/metrics | | Get Prometheus exporter metrics (this is not scrap url for prometheus server)
+
 
 ## Manage
 Other system can call the 10th API to define `Roles` and `Permissions`, and call 6th API to define user with corrospanding role.
@@ -34,3 +34,5 @@ Other system can call the 10th API to define `Roles` and `Permissions`, and call
 ## Authenticate
 System login and permission can all forward to App Mesh 1st and 2nd API to do the authentication.
 
+## UI
+All those management API can be operated by [UI](https://github.com/laoshanxi/app-mesh-ui)
