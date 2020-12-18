@@ -9,6 +9,9 @@ App Mesh can manage bellow concepts:
 4. Permissions
 
 And provide bellow APIs for security:
+
 [POST] /appmesh/login: JWT authenticate login
+
 [POST] /appmesh/auth: JWT token and permission authenticate
+
 
