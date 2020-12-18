@@ -1,1 +1,0 @@
-[success case] non-intrusion micro service application management
