@@ -5,3 +5,5 @@
 3. [Run as a standalone JWT server](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Run-as-a-standalone-JWT-server)
 
 4. [Run as a REST file server](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Run-as-a-REST-file-server)
+
+5. [Build powerfull monitor system (Grafana,Prometheus,Loki)](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Build-powerfull-monitor-system-(Grafana,Prometheus,Loki))
