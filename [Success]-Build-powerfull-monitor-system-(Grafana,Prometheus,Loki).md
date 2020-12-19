@@ -28,6 +28,40 @@ Creating apppmesh_appmesh-ui_1 ... done
 
 ## Deploy Grafana, Prometheus, Node Exporter, promtail
 ```
-cd app-mesh/script
-docker-compose -f docker-compose.yaml up -d
+$ cd app-mesh/script
+$ docker-compose -f docker-compose.yaml up -d
+Creating script_prometheus_1    ... done
+Creating script_loki_1          ... done
+Creating script_grafana_1       ... done
+Creating script_node_exporter_1 ... done
+Creating script_promtail_1      ... done
+```
+
+
+## Login Grafana
+Open target host http://192.168.3.24:3000/
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/01.png" />
+
+Input initial password admin/admin and change a new password for Grafana
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/02.png" />
+
+Add Prometheus Data Source with default address(http://localhost:9090/)
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/03.png" />
+
+In Grafana Explorer page, you can query App Mesh metrics
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/04.png" />
+
+Add Loki Data Source with default address(http://localhost:3100/)
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/05.png" />
+
+In Grafana Exploere page, you can query all app stdout of App Mesh managed applications and App Mesh logs
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/06.png" />
+
+## Clean docker compose started containers
+```
+$ cd app-mesh/script
+$ docker-compose -f docker-compose.yaml stop
+$ docker-compose -f docker-compose.yaml rm -f
+$ docker-compose -f docker-compose-appmesh.yaml stop
+$ docker-compose -f docker-compose-appmesh.yaml rm -f
 ```
