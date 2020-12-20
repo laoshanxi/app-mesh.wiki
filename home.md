@@ -1,6 +1,6 @@
 ### 1. [Promote native app to micro service app](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Promote-native-app-to-micro-service-app)
 
-### 2. [Manage customized app startup](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Manage-customized-app-startup)
+### 2. [Manage Linux app startup](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Manage-customized-app-startup)
 
 ### 3. [Run as a standalone JWT server](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Run-as-a-standalone-JWT-server)
 
