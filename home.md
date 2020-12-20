@@ -7,3 +7,5 @@
 ### 4. [Run as a REST file server](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Run-as-a-REST-file-server)
 
 ### 5. [Build powerfull monitor system (Grafana,Prometheus,Loki)](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Build-powerfull-monitor-system-(Grafana,Prometheus,Loki))
+
+### 6. [Manage cluster level Microservice applications](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Manage-cluster-level-Microservice-applications)
