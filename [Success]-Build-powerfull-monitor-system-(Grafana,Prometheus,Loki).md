@@ -26,7 +26,9 @@ Creating apppmesh_appmesh_1    ... done
 Creating apppmesh_consul_1     ... done
 Creating apppmesh_appmesh-ui_1 ... done
 ```
-Then you can access App Mesh UI (https://192.168.3.24/) with default login user (admin/Admin123).
+Then you can access App Mesh UI (https://192.168.3.24/) with initial user (admin/Admin123).
+
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/appmesh/1.png" />
 
 ## Deploy Grafana, Prometheus, Node Exporter, promtail
 ```
