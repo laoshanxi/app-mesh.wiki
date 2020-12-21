@@ -49,23 +49,23 @@ Open target host http://192.168.3.24:3000/
 
 Input initial password admin/admin and change a new password for Grafana
 
-<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/02.png" />
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/02.png" />
 
 Add Prometheus Data Source with default address(http://localhost:9090/)
 
-<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/03.png" />
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/03.png" />
 
 In Grafana Explorer page, you can query App Mesh metrics
 
-<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/04.png" />
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/04.png" />
 
 Add Loki Data Source with default address(http://localhost:3100/)
 
-<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/05.png" />
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/05.png" />
 
 In Grafana Exploere page, you can query all app stdout of App Mesh managed applications and App Mesh logs
 
-<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/06.png" />
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/06.png" />
 
 ## Clean docker compose started containers
 ```
