@@ -45,7 +45,7 @@ Creating script_promtail_1      ... done
 ## Login Grafana
 Open target host http://192.168.3.24:3000/
 
-<img src="https://raw.githubusercontent.com/laoshanxi/picture/main/wiki/01.png" />
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/01.png" />
 
 Input initial password admin/admin and change a new password for Grafana
 
