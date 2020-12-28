@@ -6,8 +6,8 @@
 
 ### 4. [A secure REST file server](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-A-secure-REST-file-server)
 
-### 5. [Build powerfull monitor system (Grafana,Prometheus,Loki)](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Build-powerfull-monitor-system-(Grafana,Prometheus,Loki))
+### 5. [Build powerful monitor system (Grafana,Prometheus,Loki)](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Build-powerfull-monitor-system-(Grafana,Prometheus,Loki))
 
 ### 6. [Manage cluster level micro-service applications](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Manage-cluster-level-Microservice-applications)
 
-### 7. [Open Service Broker support local pv for K8S](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Open-Service-Broker-support-local-pv-for-K8S)
+### 7. [Kubernetes Service Broker support local persistent volume](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Open-Service-Broker-support-local-pv-for-K8S)
