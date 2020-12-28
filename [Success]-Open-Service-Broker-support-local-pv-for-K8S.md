@@ -11,4 +11,5 @@ We usually manage applications on Kubernetes follow [Open Service Broker API](ht
 2. Service Broker schedule a dummy YAML with request requirement (plus local PV node label)
 3. When Kubernetes finished schedule dummy YAML, create corresponding Local PV remotely
 4. Service Broker create real multiple Application YAML with `Daemon Set` to make sure new container schedule to local PV node
-5. When broker instance destroying, clean remote PV accordingly
+5. Delete dummy YAML
+6. When broker instance destroying, clean remote PV accordingly
