@@ -10,4 +10,4 @@
 
 ### 6. [Manage cluster level micro-service applications](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Manage-cluster-level-Microservice-applications)
 
-### 7. [Kubernetes Service Broker support local persistent volume](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Open-Service-Broker-support-local-pv-for-K8S)
+### 7. [Kubernetes Service Broker support local persistent volume (compared with shared volume)](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Open-Service-Broker-support-local-pv-for-K8S)
