@@ -39,6 +39,7 @@ Then you can access App Mesh UI (https://192.168.3.24/) with initial user (admin
 <img src="https://raw.githubusercontent.com/laoshanxi/picture/master/appmesh/1.png" />
 
 Monitor system: Grafana, Prometheus, Node Exporter, promtail, Alert Manager
+
 <img src="https://prometheus.io/assets/architecture.png" />
 
 ## Login Grafana
@@ -68,9 +69,11 @@ In Grafana Exploere page, you can query all app stdout of App Mesh managed appli
 
 ## Prometheus UI (alertmanager)
 Open Prometheus WEB portal at http://192.168.3.24:9090/
+
 <img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/prometheus01.png" />
 
 Query metrics: appmesh_prom_process_memory_gauge
+
 <img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/prometheus02.png" />
 
 Stop node exporter to trigger alertmanager, you will get bellow email:
