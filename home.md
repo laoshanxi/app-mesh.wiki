@@ -6,7 +6,7 @@
 
 ### 4. [A secure REST file server](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-A-secure-REST-file-server)
 
-### 5. [Build powerful monitor system (Grafana,Prometheus,Loki)](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Build-powerfull-monitor-system-(Grafana,Prometheus,Loki))
+### 5. [Build powerful monitor system (Grafana,Prometheus,Loki,AlertManager)](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Build-powerfull-monitor-system-(Grafana,Prometheus,Loki))
 
 ### 6. [Manage cluster level micro-service applications](https://github.com/laoshanxi/app-mesh/wiki/%5BSuccess%5D-Manage-cluster-level-Microservice-applications)
 
