@@ -18,29 +18,28 @@ git clone --depth=1 https://github.com/laoshanxi/app-mesh.git
 cd app-mesh
 ```
 
-## Deploy App Mesh with GUI
+## Deploy all in one YAML
 ```
 cd app-mesh/script
-$ docker-compose -f docker-compose-appmesh.yaml up -d
-Creating apppmesh_appmesh_1    ... done
-Creating apppmesh_consul_1     ... done
-Creating apppmesh_appmesh-ui_1 ... done
+$ docker-compose -f docker-compose-all-in-one.yaml up -d
+Creating script_prometheus_1    ... done
+Creating script_loki_1          ... done
+Creating script_consul_1        ... done
+Creating script_grafana_1       ... done
+Creating script_node_exporter_1 ... done
+Creating script_alertmanager_1  ... done
+Creating script_promtail_1      ... done
+Creating script_appmesh_1       ... done
+Creating script_appmesh-ui_1    ... done
+
 ```
+
 Then you can access App Mesh UI (https://192.168.3.24/) with initial user (admin/Admin123).
 
 <img src="https://raw.githubusercontent.com/laoshanxi/picture/master/appmesh/1.png" />
 
-## Deploy Grafana, Prometheus, Node Exporter, promtail
-```
-$ cd app-mesh/script
-$ docker-compose -f docker-compose.yaml up -d
-Creating script_prometheus_1    ... done
-Creating script_loki_1          ... done
-Creating script_grafana_1       ... done
-Creating script_node_exporter_1 ... done
-Creating script_promtail_1      ... done
-```
-
+Monitor system: Grafana, Prometheus, Node Exporter, promtail, Alert Manager
+<img src="https://prometheus.io/assets/architecture.png" />
 
 ## Login Grafana
 Open target host http://192.168.3.24:3000/
@@ -70,8 +69,6 @@ In Grafana Exploere page, you can query all app stdout of App Mesh managed appli
 ## Clean docker compose started containers
 ```
 $ cd app-mesh/script
-$ docker-compose -f docker-compose.yaml stop
-$ docker-compose -f docker-compose.yaml rm -f
-$ docker-compose -f docker-compose-appmesh.yaml stop
-$ docker-compose -f docker-compose-appmesh.yaml rm -f
+$ docker-compose -f docker-compose-all-in-one.yaml stop
+$ docker-compose -f docker-compose-all-in-one.yaml rm -f
 ```
