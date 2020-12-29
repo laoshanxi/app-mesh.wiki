@@ -66,6 +66,19 @@ In Grafana Exploere page, you can query all app stdout of App Mesh managed appli
 
 <img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/06.png" />
 
+## Prometheus UI (alertmanager)
+Open Prometheus WEB portal at http://192.168.3.24:9090/
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/prometheus01.png" />
+
+Query metrics: appmesh_prom_process_memory_gauge
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/prometheus02.png" />
+
+Stop node exporter to trigger alertmanager, you will get bellow email:
+```
+$ docker stop script_node_exporter_1
+```
+<img src="https://raw.githubusercontent.com/laoshanxi/picture/master/wiki/email.png" />
+
 ## Clean docker compose started containers
 ```
 $ cd app-mesh/script
